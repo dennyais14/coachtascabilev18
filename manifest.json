@@ -1,0 +1,25 @@
+{
+  "name": "Coach Tascabile V18.1 · Fit Express",
+  "short_name": "Coach V18.1",
+  "description": "Allenamento adattivo casa, palestra, vacanza e Strength Lab.",
+  "start_url": "./index.html?v=18.1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
