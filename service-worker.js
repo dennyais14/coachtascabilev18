@@ -1,12 +1,12 @@
-const CACHE_NAME="coach-tascabile-v18-1";
+const CACHE_NAME="coach-tascabile-v18-2";
 const ASSETS=[
   "./",
   "./index.html",
-  "./index.html?v=18.1",
-  "./styles.css?v=18.1",
-  "./app.js?v=18.1",
-  "./v18-data.js?v=18.1",
-  "./v18.js?v=18.1",
+  "./index.html?v=18.2",
+  "./styles.css?v=18.2",
+  "./app.js?v=18.2",
+  "./v18-data.js?v=18.2",
+  "./v18.js?v=18.2",
   "./manifest.json",
   "./assets/fit-isola/ab-ad.jpg",
   "./assets/fit-isola/ab-crunch.jpg",
@@ -107,4 +107,4 @@ const ASSETS=[
 ];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('coach-tascabile-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{const r=event.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;event.respondWith((async()=>{const c=await caches.open(CACHE_NAME);if(r.mode==='navigate'){try{const res=await fetch(r);if(res.ok)return res;}catch{}return await c.match('./index.html?v=18.1')||Response.error();}const hit=await c.match(r);if(hit)return hit;try{const res=await fetch(r);if(res.ok&&new URL(r.url).pathname.startsWith(new URL(self.registration.scope).pathname))await c.put(r,res.clone());return res;}catch{return Response.error();}})());});
+self.addEventListener('fetch',event=>{const r=event.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;event.respondWith((async()=>{const c=await caches.open(CACHE_NAME);if(r.mode==='navigate'){try{const res=await fetch(r);if(res.ok)return res;}catch{}return await c.match('./index.html?v=18.2')||Response.error();}const hit=await c.match(r);if(hit)return hit;try{const res=await fetch(r);if(res.ok&&new URL(r.url).pathname.startsWith(new URL(self.registration.scope).pathname))await c.put(r,res.clone());return res;}catch{return Response.error();}})());});

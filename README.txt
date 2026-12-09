@@ -1,3 +1,7 @@
+COACH TASCABILE V18.2 — TRAINING LOG EDITION
+Novità e istruzioni aggiornate: AGGIORNAMENTO_V18_2.md.
+Le note V18.1 e V18 sono mantenute sotto come riferimento storico.
+
 COACH TASCABILE V18.1 — FIT EXPRESS EDITION
 =============================================
 Versione candidata all'installazione (PWA statica, nessun backend).

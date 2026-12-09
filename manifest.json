@@ -1,8 +1,8 @@
 {
-  "name": "Coach Tascabile V18.1 · Fit Express",
-  "short_name": "Coach V18.1",
+  "name": "Coach Tascabile V18.2 · Training Log",
+  "short_name": "Coach V18.2",
   "description": "Allenamento adattivo casa, palestra, vacanza e Strength Lab.",
-  "start_url": "./index.html?v=18.1",
+  "start_url": "./index.html?v=18.2",
   "scope": "./",
   "display": "standalone",
   "background_color": "#07111f",
